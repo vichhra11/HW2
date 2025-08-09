@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Pre:wght@400..700&family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+
+/* font-family: "Poppins", Kantumruy Pro; */
+.herobanner {
+  width: 100%;
+  height: 600px;
+  background-image: url(/assets/img/header-bg.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  object-fit: cover;
+}
+.herobanner .container-fluid {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+.box{
+  width: 300px;
+  height: 300px;
+  background-color: aliceblue;
+
+}
+.icon{
+  padding: 10px 15px;
+  background-color: orange;
+  border-radius: 50% ;
+  color: aliceblue;
+  font-size: 1.5rem;
+}
+img{
+  width: 100% !important;
+  height: 100%!important;
+}
+.svg{
+  width: 50% !important;
+  height: 50%!important;
+}
